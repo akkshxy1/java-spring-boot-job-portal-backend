@@ -19,15 +19,11 @@ public class AuthController {
     @Autowired
     private UserService userService;
 
-    @GetMapping("/")
-    public String home() {
-        return "Backend is running 🚀";
+    @GetMapping("/success")
+    public String successMessage() {
+        return "job-portal Backend run Sucessfully 🚀";
     }
 
-    @PostMapping("/register")
-    public User register(@RequestBody User user) {
-        return userService.registerUser(user);
-    }
 
     @PostMapping("/login")
     public String login(@RequestBody User user) {

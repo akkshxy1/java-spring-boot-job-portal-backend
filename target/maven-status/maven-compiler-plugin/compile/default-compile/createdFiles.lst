@@ -1,0 +1,6 @@
+com\jobportal\backend\BackendApplication.class
+com\jobportal\backend\config\SecurityConfig.class
+com\jobportal\backend\model\User.class
+com\jobportal\backend\service\UserService.class
+com\jobportal\backend\controller\AuthController.class
+com\jobportal\backend\repository\UserRepository.class
